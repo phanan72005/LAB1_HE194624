@@ -18,7 +18,7 @@ function FriendsList() {
 
   return (
     <div className="friends-section">
-      <h2>Friends List</h2>
+      <h2>My Friends</h2>
 
       {friends.map((friend) => (
         <FriendItem
